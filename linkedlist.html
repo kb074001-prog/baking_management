@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banking System — Linked List</title>
+  <link rel="stylesheet" href="linkedlist.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Banking Management (Linked List)</h1>
+    <p class="muted">Manage accounts using Linked List logic in JavaScript.</p>
+
+    <div class="controls">
+      <input id="accName" placeholder="Account Holder Name" />
+      <input id="accNumber" placeholder="Account Number" />
+      <input id="accBalance" placeholder="Opening Balance" type="number" />
+      <button id="addBtn">Add Account</button>
+      <input id="delNumber" placeholder="Delete Account Number" />
+      <button id="delBtn">Delete Account</button>
+      <button id="traverseBtn">Show All</button>
+    </div>
+
+    <div class="list">
+      <table>
+        <thead>
+          <tr><th>Account Number</th><th>Name</th><th>Balance</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <div class="footer">
+      Front-end linked list simulation — logic in <strong>linkedlist.js</strong>
+    </div>
+  </div>
+
+  <script src="linkedlist.js"></script>
+</body>
+</html>

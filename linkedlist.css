@@ -1,0 +1,65 @@
+body {
+  font-family: Inter, Segoe UI, Arial;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f4f6fb;
+  padding: 40px;
+}
+
+.app {
+  width: 900px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin: 0 0 10px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+input, button {
+  padding: 8px;
+  border: 1px solid #d7dbe6;
+  border-radius: 8px;
+}
+
+button {
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.footer {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #374151;
+}
